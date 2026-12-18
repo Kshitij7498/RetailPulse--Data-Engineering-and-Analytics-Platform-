@@ -1,0 +1,50 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local dbt metadata and generated artifacts
+dbt_project/.user.yml
+dbt_project/target/
+dbt_project/logs/
+
+# Generated datasets and reports
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Local runtime and editor state
+.github/modernize/.runtime/
+.vscode/
+.idea/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+target/
+
+# Temporary safety backups
+.gitignore.backup_*
+.dockerignore.backup_*
+
+# Local backup copies of repository configuration

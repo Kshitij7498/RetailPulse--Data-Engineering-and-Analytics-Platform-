@@ -1,0 +1,35 @@
+# Git and local development state
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# dbt generated/local files
+dbt_project/.user.yml
+dbt_project/target/
+dbt_project/logs/
+
+# Generated data and reports
+data/raw/*
+data/processed/*
+reports/*
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
